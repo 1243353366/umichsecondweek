@@ -145,8 +145,7 @@ p {
 
 main img {
   width: 100px;
-  height: 100px;
-  object-fit: cover;
+  height: auto;
   margin: 0.25rem;
   border: 3px solid var(--heading-color);
   border-radius: 0.5rem;
