@@ -1,41 +1,47 @@
 body {
   margin: 0;
-  color: #212121;
+  color: var(--text-color);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1rem;
 }
 
 .home-page {
-  --header-background: #d3d3d3;
-  --nav-background: #f8bbd0;
-  --main-background: #fff8f9;
-  --footer-background: #4b0082;
-  --heading-color: #4b0082;
-  --nav-link-color: #31124f;
-  --main-link-color: #b00020;
-  --footer-link-color: #ffd6e7;
+  --header-background: #005b56;
+  --nav-background: #ffffff;
+  --main-background: #ffffff;
+  --footer-background: #ffff4d;
+  --heading-color: #ffff00;
+  --text-color: #005b56;
+  --nav-link-color: #005b56;
+  --main-link-color: #0000ee;
+  --footer-text-color: #005b56;
+  --footer-link-color: #003b36;
 }
 
 .neighborhood-page {
-  --header-background: #dcefe3;
-  --nav-background: #c8e6d0;
-  --main-background: #f7fcf8;
-  --footer-background: #174d35;
-  --heading-color: #174d35;
-  --nav-link-color: #173d2c;
-  --main-link-color: #175c3d;
-  --footer-link-color: #d7f5e3;
+  --header-background: #174f3a;
+  --nav-background: #ffffff;
+  --main-background: #f4fbf6;
+  --footer-background: #d8edc5;
+  --heading-color: #f6ff8c;
+  --text-color: #173d30;
+  --nav-link-color: #174f3a;
+  --main-link-color: #135a37;
+  --footer-text-color: #173d30;
+  --footer-link-color: #135a37;
 }
 
 .parks-page {
-  --header-background: #dce9f5;
-  --nav-background: #c6dbef;
-  --main-background: #f7faff;
-  --footer-background: #183f66;
-  --heading-color: #183f66;
-  --nav-link-color: #183f66;
-  --main-link-color: #164f83;
-  --footer-link-color: #dcedff;
+  --header-background: #213f70;
+  --nav-background: #ffffff;
+  --main-background: #f4f7fd;
+  --footer-background: #f6d28e;
+  --heading-color: #ffdf70;
+  --text-color: #213955;
+  --nav-link-color: #213f70;
+  --main-link-color: #164f92;
+  --footer-text-color: #302d36;
+  --footer-link-color: #173f6c;
 }
 
 header {
@@ -95,7 +101,7 @@ nav a {
 
 nav a:hover,
 nav a:focus-visible {
-  background-color: var(--footer-background);
+  background-color: var(--header-background);
   color: #ffffff;
 }
 
@@ -114,7 +120,7 @@ main a {
 
 footer {
   background-color: var(--footer-background);
-  color: #ffffff;
+  color: var(--footer-text-color);
   padding: 1rem;
 }
 
