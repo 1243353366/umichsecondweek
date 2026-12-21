@@ -7,8 +7,8 @@ body {
 
 .home-page {
   --header-background: #005b56;
-  --nav-background: #ffffff;
-  --main-background: #ffffff;
+  --nav-background: #d6d6d6;
+  --main-background: #e6e6e6;
   --footer-background: #ffff4d;
   --heading-color: #ffff00;
   --text-color: #005b56;
@@ -20,8 +20,8 @@ body {
 
 .neighborhood-page {
   --header-background: #174f3a;
-  --nav-background: #ffffff;
-  --main-background: #f4fbf6;
+  --nav-background: #d6d6d6;
+  --main-background: #e6e6e6;
   --footer-background: #d8edc5;
   --heading-color: #f6ff8c;
   --text-color: #173d30;
@@ -33,8 +33,8 @@ body {
 
 .parks-page {
   --header-background: #213f70;
-  --nav-background: #ffffff;
-  --main-background: #f4f7fd;
+  --nav-background: #d6d6d6;
+  --main-background: #e6e6e6;
   --footer-background: #f6d28e;
   --heading-color: #ffdf70;
   --text-color: #213955;
@@ -56,13 +56,54 @@ header {
   z-index: 1;
   padding: 0.75rem 1rem;
   transform: translateY(-150%);
-  background-color: #31124f;
+  border-radius: 0.35rem;
+  background-color: #4b0082;
   color: #ffffff;
   font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link::after {
+  position: absolute;
+  top: 50%;
+  left: calc(100% - 1px);
+  width: 0;
+  height: 0.3rem;
+  transform: translateY(-50%);
+  border-radius: 0 0.25rem 0.25rem 0;
+  background-color: #ff1a1a;
+  box-shadow: 0 0 0.35rem #ff1a1a, 0 0 0.8rem #e00000;
+  content: "";
 }
 
 .skip-link:focus {
   transform: translateY(0);
+}
+
+.skip-link:focus::after {
+  animation: lightsaber-extend 300ms ease-out forwards;
+}
+
+@keyframes lightsaber-extend {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 6rem;
+  }
+}
+
+.skip-link:focus-visible {
+  outline: 3px solid #ff1a1a;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skip-link:focus::after {
+    animation: none;
+    width: 6rem;
+  }
 }
 
 nav {
