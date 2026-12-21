@@ -181,6 +181,52 @@ h1 {
   color: var(--heading-color);
 }
 
+.parks-page h1 {
+  color: #ffffff;
+}
+
+.parks-feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.parks-feature > img {
+  width: 200px;
+  max-width: 35%;
+  height: auto;
+  border: 3px solid var(--heading-color);
+  border-radius: 0.75rem;
+}
+
+.parks-video-card {
+  flex: 1 1 16rem;
+}
+
+.parks-video-link,
+.parks-video-details a {
+  color: #ffb6d9;
+  font-weight: 700;
+}
+
+.parks-video-link {
+  font-size: 1.15rem;
+}
+
+.parks-video-link:hover,
+.parks-video-link:focus-visible,
+.parks-video-details a:hover,
+.parks-video-details a:focus-visible {
+  color: #ffffff;
+}
+
+.parks-video-details {
+  margin: 0.5rem 0 0;
+  color: #ffffff;
+}
+
 p {
   line-height: 1.6;
 }
