@@ -50,12 +50,12 @@ header {
 }
 
 .skip-link {
-  position: absolute;
-  top: 0.5rem;
-  left: 0.5rem;
+  position: relative;
   z-index: 1;
+  display: block;
+  width: max-content;
+  margin-bottom: 0.75rem;
   padding: 0.75rem 1rem;
-  transform: translateY(-150%);
   border-radius: 0.35rem;
   background-color: #4b0082;
   color: #ffffff;
@@ -76,8 +76,9 @@ header {
   content: "";
 }
 
-.skip-link:focus {
-  transform: translateY(0);
+.skip-link:hover {
+  background-color: #4b0082;
+  color: #ffffff;
 }
 
 .skip-link:focus::after {
