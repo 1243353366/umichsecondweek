@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  color: #212121;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+}
+
+header {
+  background-color: #d3d3d3;
+  padding: 1rem;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1;
+  padding: 0.75rem 1rem;
+  transform: translateY(-150%);
+  background-color: #31124f;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+nav {
+  display: inline-block;
+  width: 80%;
+  background-color: #f8bbd0;
+  padding: 0.75rem 0.5rem;
+  vertical-align: middle;
+}
+
+nav img {
+  width: 10%;
+  height: auto;
+  border: 3px solid #4b0082;
+  border-radius: 0.75rem;
+  vertical-align: middle;
+}
+
+nav ul {
+  display: inline-block;
+  width: 85%;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  vertical-align: middle;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  color: #31124f;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background-color: #31124f;
+  color: #ffffff;
+}
+
+main {
+  background-color: #fff8f9;
+  font-size: 1.1rem;
+  padding: 1rem;
+}
+
+main a {
+  color: #b00020;
+  font-weight: 700;
+  text-decoration-thickness: 0.12em;
+  text-underline-offset: 0.15em;
+}
+
+footer {
+  background-color: #4b0082;
+  color: #ffffff;
+  padding: 1rem;
+}
+
+footer a {
+  color: #ffd6e7;
+}
+
+/* li {
+  display: inline-block;
+  width: 30%;
+} */
+
+h1 {
+  text-align: center;
+  font-family: cursive;
+  color: #4b0082;
+}
+
+p {
+  line-height: 1.6;
+}
+
+main img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin: 0.25rem;
+  border: 3px solid #4b0082;
+  border-radius: 0.5rem;
+  box-shadow: 0 3px 8px rgb(0 0 0 / 18%);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-evenly;
+  align-items: center;
+  row-gap: 1rem;
+}
+
+.grid img {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 0.75rem;
+}
+
+main img:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgb(0 0 0 / 25%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main img {
+    transition: none;
+  }
+}
