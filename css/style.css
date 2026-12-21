@@ -5,8 +5,41 @@ body {
   font-size: 1rem;
 }
 
+.home-page {
+  --header-background: #d3d3d3;
+  --nav-background: #f8bbd0;
+  --main-background: #fff8f9;
+  --footer-background: #4b0082;
+  --heading-color: #4b0082;
+  --nav-link-color: #31124f;
+  --main-link-color: #b00020;
+  --footer-link-color: #ffd6e7;
+}
+
+.neighborhood-page {
+  --header-background: #dcefe3;
+  --nav-background: #c8e6d0;
+  --main-background: #f7fcf8;
+  --footer-background: #174d35;
+  --heading-color: #174d35;
+  --nav-link-color: #173d2c;
+  --main-link-color: #175c3d;
+  --footer-link-color: #d7f5e3;
+}
+
+.parks-page {
+  --header-background: #dce9f5;
+  --nav-background: #c6dbef;
+  --main-background: #f7faff;
+  --footer-background: #183f66;
+  --heading-color: #183f66;
+  --nav-link-color: #183f66;
+  --main-link-color: #164f83;
+  --footer-link-color: #dcedff;
+}
+
 header {
-  background-color: #d3d3d3;
+  background-color: var(--header-background);
   padding: 1rem;
 }
 
@@ -29,7 +62,7 @@ header {
 nav {
   display: inline-block;
   width: 80%;
-  background-color: #f8bbd0;
+  background-color: var(--nav-background);
   padding: 0.75rem 0.5rem;
   vertical-align: middle;
 }
@@ -37,7 +70,7 @@ nav {
 nav img {
   width: 10%;
   height: auto;
-  border: 3px solid #4b0082;
+  border: 3px solid var(--heading-color);
   border-radius: 0.75rem;
   vertical-align: middle;
 }
@@ -55,38 +88,38 @@ nav a {
   display: inline-block;
   padding: 0.5rem 0.75rem;
   border-radius: 0.5rem;
-  color: #31124f;
+  color: var(--nav-link-color);
   font-weight: 700;
   text-decoration: none;
 }
 
 nav a:hover,
 nav a:focus-visible {
-  background-color: #31124f;
+  background-color: var(--footer-background);
   color: #ffffff;
 }
 
 main {
-  background-color: #fff8f9;
+  background-color: var(--main-background);
   font-size: 1.1rem;
   padding: 1rem;
 }
 
 main a {
-  color: #b00020;
+  color: var(--main-link-color);
   font-weight: 700;
   text-decoration-thickness: 0.12em;
   text-underline-offset: 0.15em;
 }
 
 footer {
-  background-color: #4b0082;
+  background-color: var(--footer-background);
   color: #ffffff;
   padding: 1rem;
 }
 
 footer a {
-  color: #ffd6e7;
+  color: var(--footer-link-color);
 }
 
 /* li {
@@ -97,7 +130,7 @@ footer a {
 h1 {
   text-align: center;
   font-family: cursive;
-  color: #4b0082;
+  color: var(--heading-color);
 }
 
 p {
@@ -109,7 +142,7 @@ main img {
   height: 100px;
   object-fit: cover;
   margin: 0.25rem;
-  border: 3px solid #4b0082;
+  border: 3px solid var(--heading-color);
   border-radius: 0.5rem;
   box-shadow: 0 3px 8px rgb(0 0 0 / 18%);
   transition: transform 160ms ease, box-shadow 160ms ease;
